@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797152255856,
+  "lastUpdate": 1797540022568,
   "repoUrl": "https://github.com/metacall/core",
   "entries": {
     "MetaCall Benchmark (macos-latest)": [
@@ -334248,6 +334248,756 @@ window.BENCHMARK_DATA = {
             "value": 0.3608561619261608,
             "unit": "ms/iter",
             "extra": "iterations: 3\ncpu: 0.3640492503275845 ms\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "somisettybhuvan5@gmail.com",
+            "name": "Bhuvan Somisetty",
+            "username": "bhuvan-somisetty"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5175837fb7a268da6bbe4383f0611dda70e37ed3",
+          "message": "ci: remove the cmake uninstall step on macos (#1025)",
+          "timestamp": "2026-12-17T21:20:01+01:00",
+          "tree_id": "23132fb5b4d2dc1c4cfe0b803ee893ea02b263c4",
+          "url": "https://github.com/metacall/core/commit/5175837fb7a268da6bbe4383f0611dda70e37ed3"
+        },
+        "date": 1797540022404,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5",
+            "value": 851.521070023864,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 825.311999999976 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5",
+            "value": 887.728205975236,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 862.8910000001154 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5",
+            "value": 1212.827495008355,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1191.998999999738 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5",
+            "value": 1399.5896080110128,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1111.3900000008962 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5",
+            "value": 990.4133290153823,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 939.5480000006434 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5_mean",
+            "value": 1068.41594160677,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 986.2280000002738 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5_median",
+            "value": 990.4133290153823,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 939.5480000006434 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5_stddev",
+            "value": 232.54383714322935,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 159.13219953079656 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_c_api_bench/call_object/iterations:1/repeats:5_cv",
+            "value": 0.21765290846700694,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 0.16135437194112556 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 2011.5309749973562,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1747.9670000000501 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 1602.1070789950045,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1424.0389999996291 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 1789.3171059562292,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1696.4739999997214 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 1505.715234011916,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1488.4109999997115 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 1835.6656029857277,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1674.0020000007369 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5_mean",
+            "value": 1748.8671993892465,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1606.17859999997 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5_median",
+            "value": 1789.3171059562294,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1674.002000000737 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5_stddev",
+            "value": 199.2635365727197,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 141.3340588123266 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_va_args/iterations:1/repeats:5_cv",
+            "value": 0.1139386321856274,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 0.08799398697774283 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1823.6499120258145,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1685.710000000606 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1705.9526299910317,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1654.2509999990216 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1635.009815006299,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1504.2120000006598 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1833.9054090141076,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1525.6540000000953 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1609.3811780191913,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1438.8649999994989 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5_mean",
+            "value": 1721.5797888112888,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1561.7383999999763 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5_median",
+            "value": 1705.9526299910317,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1525.6540000000955 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5_stddev",
+            "value": 104.11826416153409,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 104.44709403953031 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_call_bench/call_array_args/iterations:1/repeats:5_cv",
+            "value": 0.06047832626649582,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 0.06687873848752895 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_init_bench/init/iterations:1/repeats:1",
+            "value": 4.021499999964817,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 3.999000000000086 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_init_bench/load/iterations:1/repeats:1",
+            "value": 88.68479199998092,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 85.40900000000006 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_init_bench/load_warm/iterations:1/repeats:1",
+            "value": 149.37499997813575,
+            "unit": "us/iter",
+            "extra": "iterations: 1\ncpu: 148.000000000037 us\nthreads: 1"
+          },
+          {
+            "name": "metacall_py_init_bench/destroy/iterations:1/repeats:1",
+            "value": 13.892084000019622,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 13.363999999999931 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3",
+            "value": 1.7045045830000163,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 1.6386539999999996 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3",
+            "value": 1.30048933300003,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 1.259465 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3",
+            "value": 2.157892791999984,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 1.454961 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3_mean",
+            "value": 1.72096223600001,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 1.4510266666666665 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3_median",
+            "value": 1.7045045830000163,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 1.454961 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3_stddev",
+            "value": 0.42893858958244085,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.1896251134853534 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterate/iterations:1000/repeats:3_cv",
+            "value": 0.249243464272297,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.1306834104716799 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 2.97898808299999,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 2.6831389999999997 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 2.3218242499999633,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 2.2571949999999994 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 2.091776624999966,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 2.026413 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3_mean",
+            "value": 2.4641963193333063,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 2.3222489999999993 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3_median",
+            "value": 2.3218242499999633,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 2.2571949999999994 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3_stddev",
+            "value": 0.4604219775340083,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.3331610375719246 ms\nthreads: 1"
+          },
+          {
+            "name": "set_bench/set_iterators/iterations:1000/repeats:3_cv",
+            "value": 0.18684468194424397,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.14346482120217283 ms\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/rapid_json_small",
+            "value": 1.14102459394435,
+            "unit": "us/iter",
+            "extra": "iterations: 600595\ncpu: 1.0964610094989133 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/rapid_json_numbers",
+            "value": 1102.025187500022,
+            "unit": "us/iter",
+            "extra": "iterations: 1024\ncpu: 608.3886718750001 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/rapid_json_strings",
+            "value": 232.18130687563186,
+            "unit": "us/iter",
+            "extra": "iterations: 3956\ncpu: 186.79196157735095 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/rapid_json_nested",
+            "value": 3269.128062499839,
+            "unit": "us/iter",
+            "extra": "iterations: 272\ncpu: 2985.985294117647 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/rapid_json_small",
+            "value": 2.282148586500185,
+            "unit": "us/iter",
+            "extra": "iterations: 313548\ncpu: 2.214908084248662 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/rapid_json_numbers",
+            "value": 733.9433053278497,
+            "unit": "us/iter",
+            "extra": "iterations: 976\ncpu: 711.8237704918037 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/rapid_json_strings",
+            "value": 236.7110775862039,
+            "unit": "us/iter",
+            "extra": "iterations: 2900\ncpu: 232.05551724137928 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/rapid_json_nested",
+            "value": 8172.683908046095,
+            "unit": "us/iter",
+            "extra": "iterations: 87\ncpu: 7928.02298850575 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/simd_json_small",
+            "value": 0.4431519335701735,
+            "unit": "us/iter",
+            "extra": "iterations: 1554844\ncpu: 0.431721767585686 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/simd_json_numbers",
+            "value": 305.6763300469676,
+            "unit": "us/iter",
+            "extra": "iterations: 2130\ncpu: 294.16713615023394 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/simd_json_strings",
+            "value": 57.71030839999867,
+            "unit": "us/iter",
+            "extra": "iterations: 10000\ncpu: 54.17660000000008 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_serialize/simd_json_nested",
+            "value": 1984.4495343512035,
+            "unit": "us/iter",
+            "extra": "iterations: 393\ncpu: 1892.7938931297685 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/simd_json_small",
+            "value": 2.0740774497990437,
+            "unit": "us/iter",
+            "extra": "iterations: 365979\ncpu: 2.021602332374264 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/simd_json_numbers",
+            "value": 874.0475478180215,
+            "unit": "us/iter",
+            "extra": "iterations: 1077\ncpu: 769.6991643454033 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/simd_json_strings",
+            "value": 146.88958187357227,
+            "unit": "us/iter",
+            "extra": "iterations: 5252\ncpu: 106.04360243716681 us\nthreads: 1"
+          },
+          {
+            "name": "serial_bench_deserialize/simd_json_nested",
+            "value": 8758.510416666564,
+            "unit": "us/iter",
+            "extra": "iterations: 108\ncpu: 7078.564814814803 us\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 2009.9436250014833,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1937.8009999997757 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 2258.0720000057113,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 2014.969000000053 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 2340.1080100330773,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 2121.720999999577 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 2372.328786965454,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 2203.650999999027 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5",
+            "value": 1888.0835360175752,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1787.8219999993892 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5_mean",
+            "value": 2173.7071916046602,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 2013.1927999995646 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5_median",
+            "value": 2258.0720000057113,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 2014.9690000000533 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5_stddev",
+            "value": 213.69169952959206,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 161.65686811008737 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_va_args/iterations:1/repeats:5_cv",
+            "value": 0.09830749070294141,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 0.08029875137151411 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 2034.535306986072,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1768.9920000008392 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1952.4709539945775,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1893.9469999993114 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1889.5102560329633,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1841.425000000676 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1950.5732200042871,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1798.428000001401 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5",
+            "value": 1690.4173349622624,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 1634.1990000002688 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5_mean",
+            "value": 1903.5014143960325,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1787.3982000004994 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5_median",
+            "value": 1950.5732200042871,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 1798.428000001401 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5_stddev",
+            "value": 129.79236217849424,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 97.72663591192227 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_rb_call_bench/call_array_args/iterations:1/repeats:5_cv",
+            "value": 0.06818611281130908,
+            "unit": "ms/iter",
+            "extra": "iterations: 5\ncpu: 0.05467535768576637 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3",
+            "value": 4663.7062510004625,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 739.07499999997 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3",
+            "value": 6547.425650986952,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 860.3699999999561 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3",
+            "value": 6955.697526001131,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 865.5910000000277 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3_mean",
+            "value": 6055.609809329515,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 821.6786666666512 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3_median",
+            "value": 6547.425650986952,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 860.3699999999561 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3_stddev",
+            "value": 1222.5866504050762,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 71.5844886852983 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_va_args/iterations:1/repeats:3_cv",
+            "value": 0.20189323435626752,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.08711980922627455 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3",
+            "value": 6899.132786010967,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 948.3260000001242 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3",
+            "value": 3985.0584849854727,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 882.5229999999929 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3",
+            "value": 4258.189245995027,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 840.5189999998842 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3_mean",
+            "value": 5047.460172330489,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 890.4560000000005 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3_median",
+            "value": 4258.189245995027,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 882.5229999999929 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3_stddev",
+            "value": 1609.4001069787262,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 54.33954986023428 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_array_args/iterations:1/repeats:3_cv",
+            "value": 0.31885345342618954,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.06102440756223132 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3",
+            "value": 0.004833000048165559,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 0.006000000000838668 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3",
+            "value": 0.005916999839428172,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 0.005999999999062311 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3",
+            "value": 0.0040410000110568944,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 0.004000000000559112 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3_mean",
+            "value": 0.004930333299550208,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.005333333333486697 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3_median",
+            "value": 0.004833000048165559,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.005999999999062311 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3_stddev",
+            "value": 0.0009417797833788437,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.0011547005380278638 ms\nthreads: 1"
+          },
+          {
+            "name": "metacall_node_call_bench/call_async/iterations:1/repeats:3_cv",
+            "value": 0.19101746802082564,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.21650635087399872 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 0.40135758299999225,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 0.3832939999999998 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 0.44667966700001216,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 0.36803200000000036 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3",
+            "value": 0.3758918750000362,
+            "unit": "ms/iter",
+            "extra": "iterations: 1000\ncpu: 0.3701469999999994 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3_mean",
+            "value": 0.40797637500001355,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.37382433333333315 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3_median",
+            "value": 0.40135758299999225,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.37014699999999934 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3_stddev",
+            "value": 0.035855043992619136,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.008268872131878238 ms\nthreads: 1"
+          },
+          {
+            "name": "set_small_bench/set_iterators/iterations:1000/repeats:3_cv",
+            "value": 0.08788509872077262,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.022119673318603948 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3",
+            "value": 22.789041999999426,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 22.453999999999972 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3",
+            "value": 63.3492079999769,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 63.18100000000004 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3",
+            "value": 165.61483399999588,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 160.15099999999993 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3_mean",
+            "value": 83.9176946666574,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 81.92866666666664 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3_median",
+            "value": 63.3492079999769,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 63.18100000000004 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3_stddev",
+            "value": 73.60094223530446,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 70.73699319545132 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_macro/iterations:1/repeats:3_cv",
+            "value": 0.8770610599786646,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.8633973439754665 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3",
+            "value": 258.69929200001707,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 251.53399999999993 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3",
+            "value": 415.1142499999878,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 400.9469999999997 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3",
+            "value": 416.0395839999751,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 403.3669999999998 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3_mean",
+            "value": 363.28437533332664,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 351.9493333333331 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3_median",
+            "value": 415.1142499999878,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 400.9469999999997 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3_stddev",
+            "value": 90.5745207143233,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 86.97064721119041 ms\nthreads: 1"
+          },
+          {
+            "name": "log_bench/call_va/iterations:1/repeats:3_cv",
+            "value": 0.2493212669309487,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 0.24711127135115224 ms\nthreads: 1"
           }
         ]
       }
